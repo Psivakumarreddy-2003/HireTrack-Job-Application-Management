@@ -1,3 +1,6 @@
+## API Documentation Screenshot
+
+![HireTrack Swagger API Overview](screenshots/hiretrack_api_overview.png)
 # HireTrack – Job Application Management System
 
 ## Project Overview
